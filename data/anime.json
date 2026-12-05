@@ -693,33 +693,6 @@
           ]
         }
       ]
-    },
-    {
-      "slug": "g",
-      "title": "G",
-      "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPN_apeGdu1qwlN9WnZogLaVYb-JZAP36NUuDSKqo9Lj5Q9_mJlRcdsM&s=10",
-      "banner": "",
-      "category": "anime",
-      "rating": 0,
-      "added_at": "2026-12-05T07:38:35.230Z",
-      "seasons": [
-        {
-          "number": 1,
-          "episodes": [
-            {
-              "number": 1,
-              "url": "https://rumble.com/live-hls-dvr/mjXVdXcMQRk/playlist.m3u8?esp=hd",
-              "sources": [
-                {
-                  "quality": "1080p",
-                  "url": "https://rumble.com/live-hls-dvr/mjXVdXcMQRk/playlist.m3u8?esp=hd"
-                }
-              ],
-              "added_at": "2026-12-05T07:38:35.230Z"
-            }
-          ]
-        }
-      ]
     }
   ]
 }
